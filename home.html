@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alphabet - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="logo-block">
+                <span class="logo-letter">A</span>
+                <div class="logo-text">
+                    <h1>ALPHABET</h1>
+                    <span class="logo-sub">&amp; NUMBERS — se24d28</span>
+                </div>
+            </div>
+            <nav>
+                <a href="home" class="nav-link active" data-page="home">Home</a>
+                <a href="vowels" class="nav-link" data-page="vowels">Vowels</a>
+                <a href="consonants" class="nav-link" data-page="consonants">Consonants</a>
+                <a href="numbers" class="nav-link" data-page="numbers">Numbers</a>
+                <a href="symbols" class="nav-link" data-page="symbols">Symbols</a>
+            </nav>
+        </div>
+    </header>
+    <main id="content" class="content-area">
+        <section class="home-hero">
+            <div class="hero-text">
+                <p class="hero-label">English Character Set</p>
+                <h2 class="hero-title">26 Letters.<br>10 Digits.<br>∞ Words.</h2>
+                <p class="hero-desc">A structured exploration of the foundational building blocks of the English language — letters, sounds, numbers, and punctuation.</p>
+            </div>
+            <div class="hero-giant">A</div>
+        </section>
+
+        <section class="home-carousel-section">
+            <div class="section-label">— Featured Letters</div>
+            <div class="carousel-wrapper" id="homeCarousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <div class="c-letter">A</div>
+                        <div class="c-info">
+                            <div class="c-type">Vowel</div>
+                            <div class="c-word">Apple, Ant, Arrow</div>
+                            <div class="c-desc">The first letter of the alphabet. Used in over 8% of English text.</div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="c-letter">B</div>
+                        <div class="c-info">
+                            <div class="c-type">Consonant</div>
+                            <div class="c-word">Bird, Book, Bridge</div>
+                            <div class="c-desc">A bilabial stop — made by pressing both lips together.</div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="c-letter">E</div>
+                        <div class="c-info">
+                            <div class="c-type">Vowel</div>
+                            <div class="c-word">Elephant, Echo, Edge</div>
+                            <div class="c-desc">The most common letter in English, appearing in ~13% of all text.</div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="c-letter">S</div>
+                        <div class="c-info">
+                            <div class="c-type">Consonant</div>
+                            <div class="c-word">Sun, Snake, Stone</div>
+                            <div class="c-desc">A sibilant consonant. Forms plurals and verb conjugations.</div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="c-letter">Z</div>
+                        <div class="c-info">
+                            <div class="c-type">Consonant</div>
+                            <div class="c-word">Zero, Zone, Zebra</div>
+                            <div class="c-desc">The last letter of the alphabet. Rarest in English usage.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="c-btn" id="carouselPrev">&#8592;</button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="c-btn" id="carouselNext">&#8594;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-stats">
+            <div class="stat-box">
+                <div class="stat-num">26</div>
+                <div class="stat-label">Letters</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-num">21</div>
+                <div class="stat-label">Consonants</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-num">5</div>
+                <div class="stat-label">Vowels</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-num">10</div>
+                <div class="stat-label">Digits</div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <span>&copy; 2026 Student se24d28</span>
+            <span class="footer-mid">Вэб зохиомж — Бие даалт 2</span>
+            <span class="footer-right">A–Z · 0–9</span>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

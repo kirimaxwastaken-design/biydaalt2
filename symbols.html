@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alphabet - Symbols</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="logo-block">
+                <span class="logo-letter">A</span>
+                <div class="logo-text">
+                    <h1>ALPHABET</h1>
+                    <span class="logo-sub">&amp; NUMBERS — se24d28</span>
+                </div>
+            </div>
+            <nav>
+                <a href="home" class="nav-link" data-page="home">Home</a>
+                <a href="vowels" class="nav-link" data-page="vowels">Vowels</a>
+                <a href="consonants" class="nav-link" data-page="consonants">Consonants</a>
+                <a href="numbers" class="nav-link" data-page="numbers">Numbers</a>
+                <a href="symbols" class="nav-link active" data-page="symbols">Symbols</a>
+            </nav>
+        </div>
+    </header>
+    <main id="content" class="content-area">
+        <div class="page-header">
+            <div class="page-header-letter">!</div>
+            <div class="page-header-text">
+                <h2>Symbols</h2>
+                <p>Punctuation marks that shape meaning, rhythm, and tone in writing.</p>
+            </div>
+        </div>
+
+        <div class="symbols-intro">
+            <p>Click any symbol card to copy it to your clipboard.</p>
+        </div>
+
+        <div class="symbols-grid" id="symbolsGrid">
+            <div class="sym-card" data-symbol="." data-copyable="true">
+                <div class="sym-char">.</div>
+                <div class="sym-name">Period</div>
+                <div class="sym-use">Ends a declarative sentence.</div>
+                <div class="sym-example">"The sky is blue."</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol="," data-copyable="true">
+                <div class="sym-char">,</div>
+                <div class="sym-name">Comma</div>
+                <div class="sym-use">Separates items or clauses.</div>
+                <div class="sym-example">"I need bread, milk, and eggs."</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol="!" data-copyable="true">
+                <div class="sym-char">!</div>
+                <div class="sym-name">Exclamation Mark</div>
+                <div class="sym-use">Expresses strong emotion or emphasis.</div>
+                <div class="sym-example">"What a surprise!"</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol="?" data-copyable="true">
+                <div class="sym-char">?</div>
+                <div class="sym-name">Question Mark</div>
+                <div class="sym-use">Ends a direct question.</div>
+                <div class="sym-example">"How are you?"</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol=";" data-copyable="true">
+                <div class="sym-char">;</div>
+                <div class="sym-name">Semicolon</div>
+                <div class="sym-use">Links related independent clauses.</div>
+                <div class="sym-example">"I came; I saw; I conquered."</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol=":" data-copyable="true">
+                <div class="sym-char">:</div>
+                <div class="sym-name">Colon</div>
+                <div class="sym-use">Introduces a list or explanation.</div>
+                <div class="sym-example">"Bring: pen, paper, ruler."</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol="&quot;" data-copyable="true">
+                <div class="sym-char">"</div>
+                <div class="sym-name">Quotation Mark</div>
+                <div class="sym-use">Encloses direct speech or quotes.</div>
+                <div class="sym-example">"Hello," she said.</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+            <div class="sym-card" data-symbol="-" data-copyable="true">
+                <div class="sym-char">-</div>
+                <div class="sym-name">Hyphen</div>
+                <div class="sym-use">Joins compound words or splits syllables.</div>
+                <div class="sym-example">"well-known author"</div>
+                <div class="sym-copy-hint">Click to copy</div>
+            </div>
+        </div>
+
+        <div class="copy-toast" id="copyToast">Copied!</div>
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <span>&copy; 2026 Student se24d28</span>
+            <span class="footer-mid">Вэб зохиомж — Бие даалт 2</span>
+            <span class="footer-right">A–Z · 0–9</span>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
